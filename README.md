@@ -2,7 +2,7 @@
 
 I'm Esraa, a software developer and entrepreneur who enjoys building whatever I can imagine.
 
-I like experimenting with technology, figuring things out, solving problems, and seeing what I can create. I'm particularly interested in turning ideas into real products that people can actually use.
+I like experimenting with technology, figuring things out, solving problems, and seeing what I can create. 
 
 ### 💻 What I Work With
 
