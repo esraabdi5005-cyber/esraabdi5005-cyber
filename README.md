@@ -32,7 +32,6 @@ I've built over **30 public repositories**, but privately... let's just say ther
 - Business and Entrepreneurship
 - Database Design and Backend Development
 - Exploring new technologies
-- Turning ideas into actual products
 
 ### 🎯 Fun Facts
 
