@@ -22,10 +22,6 @@ It's designed specifically for dental clinics in Somalia, with a primary focus o
 
 Building OpsDent has allowed me to explore more than just software development. I've also worked on product development, business strategy, customer acquisition, and building a product around real-world needs.
 
-### 📂 Other Projects
-
-I enjoy working on different ideas across software development, automation, and technology.
-
 I've built over **30 public repositories**, but privately... let's just say there's a lot more going on. 👀
 
 ### 🧠 What Interests Me
