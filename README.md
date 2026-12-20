@@ -4,7 +4,7 @@ I'm Esraa, a software developer and entrepreneur who enjoys building whatever I 
 
 I like experimenting with technology, figuring things out, solving problems, and seeing what I can create. 
 
-### 💻 What I Work With
+### What I Work With
 
 My main tech stack includes:
 
@@ -14,7 +14,7 @@ My main tech stack includes:
 - **Tools & Platforms:** Git, GitHub, Vercel, VS Code
 - **Other Interests:** AI, Automation, API Development, Software Engineering
 
-### 🚀 Featured Project
+### Featured Project
 
 My favorite project is [**OpsDent**](https://opsdent.com), a Dental Clinic Patient Management System I founded and developed.
 
@@ -22,7 +22,7 @@ It's designed specifically for dental clinics in Somalia, with a primary focus o
 
 I've built over **30 public repositories**, but privately... let's just say there's a lot more going on. 👀
 
-### 🧠 What Interests Me
+### What Interests Me
 
 - Software Engineering and Product Development
 - Artificial Intelligence and AI Automation
@@ -31,7 +31,7 @@ I've built over **30 public repositories**, but privately... let's just say ther
 - Database Design and Backend Development
 - Exploring new technologies
 
-### 🎯 Fun Facts
+### Fun Facts
 
 - I love coming up with new project ideas.
 - I'm interested in business and entrepreneurship.
